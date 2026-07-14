@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Blue200-color: hsl(193, 38%, 86%);
+  --Blue900-color: hsl(217, 19%, 24%);
+  --Blue950-color: hsl(218, 23%, 16%);
+  --Green300-color: hsl(150, 100%, 66%);
+}
+
+.container {
+  background-color: var(--Blue950-color);
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 90%;
+  max-width: 500px;
+  padding: 2rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background-color: var(--Blue900-color);
+  border-radius: 20px;
+}
+
+.surah {
+  color: var(--Green300-color);
+  font-size: 13px;
+  letter-spacing: 1.2px;
+  padding: 0;
+  text-align: center;
+}
+
+.ayah {
+  color: var(--Blue200-color);
+  font-size: 1.5rem;
+  line-height: 1.5;
+  direction: rtl;
+  padding: 0;
+  text-align: center;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.divider img {
+  display: block;
+  width: 100%;
+}
+
+.btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  position: absolute;
+  left: 50.3%;
+  transform: translateX(-50%);
+  bottom: -22px;
+  border-color: transparent;
+  background-color: var(--Green300-color);
+  cursor: pointer;
+  transition: box-shadow 0.4s ease;
+}
+
+.btn:hover {
+  box-shadow: 0 0 25px var(--Green300-color);
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.loading div {
+  width: 15px;
+  height: 15px;
+  background-color: var(--Green300-color);
+  border-radius: 50%;
+  animation: up-and-down 0.9s infinite alternate;
+}
+
+.loading .two {
+  animation-delay: 0.3s;
+}
+
+.loading .three {
+  animation-delay: 0.6s;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes up-and-down {
+  to {
+    opacity: 0.2;
+    transform: translateY(-15px);
+  }
+}
